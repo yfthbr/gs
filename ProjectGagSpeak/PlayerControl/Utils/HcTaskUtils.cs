@@ -48,6 +48,20 @@ public static unsafe class HcTaskUtils
         return false;
     }
 
+    public static bool? UnfollowTarget()
+    {
+        if (!PlayerData.Available)
+            return false;
+        if (Svc.Targets.Target != null && NodeThrottler.Throttle("Unfollow", 200))
+        {
+            // Game cancels follow on emote or movement, use /yes as a fitting confirmation that following is over
+            ChatControlService.SendCommand("yes");
+            return true;
+        }
+
+        return false;
+    }
+
     public static bool? LockOnToTarget()
     {
         if (!PlayerData.Available)
