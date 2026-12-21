@@ -55,7 +55,7 @@ public static unsafe class HcTaskUtils
         if (Svc.Targets.Target != null && NodeThrottler.Throttle("Unfollow", 200))
         {
             // Game cancels follow on emote or movement, use /yes as a fitting confirmation that following is over
-            ChatControlService.SendCommand("yes");
+            ChatControlService.SendCommand("facetarget");
             return true;
         }
 
