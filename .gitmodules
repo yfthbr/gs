@@ -8,7 +8,7 @@
 	branch = main
 [submodule "Submodules/GagspeakAPI"]
 	path = Submodules/GagspeakAPI
-	url = https://github.com/Project-GagSpeak/api.git
+	url = https://github.com/yfthbr/gsapi.git
 	branch = main
 [submodule "Submodules/Penumbra.API"]
 	path = Submodules/Penumbra.Api
